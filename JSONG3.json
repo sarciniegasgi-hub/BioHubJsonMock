@@ -1,0 +1,67 @@
+{
+  "auditoria_registro": {
+    "_descripcion": "Sección a cargo del Grupo 3. Registra quién hizo qué cambio, cuándo, por qué, y el estado del flujo de aprobación.",
+    "metadatos_auditoria": {
+      "id_registro": "",
+      "version_actual": 0,
+      "total_versiones": 0,
+      "fecha_primera_creacion": "",
+      "fecha_ultima_modificacion": "",
+      "usuario_creador": "",
+      "usuario_ultima_modificacion": ""
+    },
+    "historial_cambios": [
+      {
+        "id_cambio": "",
+        "version": 0,
+        "tipo_cambio": "",
+        "descripcion_cambio": "",
+        "campo_modificado": "",
+        "valor_anterior": "",
+        "valor_nuevo": "",
+        "motivo": "",
+        "usuario": {
+          "id_usuario": "",
+          "nombre": "",
+          "rol": "",
+          "institucion": ""
+        },
+        "fecha_hora": "",
+        "ip_origen": "",
+        "requirio_aprobacion": false,
+        "estado_aprobacion": ""
+      }
+    ],
+    "flujo_aprobacion": {
+      "estado_actual": "",
+      "etapas": [
+        {
+          "etapa": "",
+          "responsable": {
+            "id_usuario": "",
+            "nombre": "",
+            "rol": ""
+          },
+          "accion": "",
+          "comentario": "",
+          "fecha_hora": "",
+          "resultado": ""
+        }
+      ]
+    },
+    "clasificacion_sensibilidad": {
+      "nivel": "",
+      "razon": "",
+      "campos_restringidos": [],
+      "roles_autorizados_ver_todo": [],
+      "fecha_clasificacion": "",
+      "clasificado_por": ""
+    },
+    "integridad": {
+      "hash_version_actual": "",
+      "firma_digital": "",
+      "verificado": false,
+      "fecha_verificacion": ""
+    }
+  }
+}
