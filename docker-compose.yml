@@ -1,0 +1,12 @@
+services:
+  biohub-auditoria:
+    build: .
+    container_name: biohub-auditoria-mock
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    restart: always
+    environment:
+      - NODE_ENV=development
